@@ -24,6 +24,37 @@
   · <a href="https://contextary.dev/?view=pricing">Pricing &amp; plans</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins#install-with-codex"><img src="https://img.shields.io/badge/Codex-local%20plugin-10a37f" alt="Codex local plugin"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins#install-with-codex"><img src="https://img.shields.io/badge/ChatGPT-local%20workspace-10a37f" alt="ChatGPT local workspace integration"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins#install-with-claude-code"><img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/llms-install.md#cline-specific-configuration"><img src="https://img.shields.io/badge/Cline-setup%20tested-22c55e" alt="Cline setup tested"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate"><img src="https://img.shields.io/badge/MCP%20Registry-active-22c55e" alt="Official MCP Registry active"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md"><img src="https://img.shields.io/badge/MCPB-Windows%20bundle-0078d6" alt="Windows MCPB desktop bundle"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/plugins/hammer-mapping-guide/README.md"><img src="https://img.shields.io/badge/Claude%20skills-approved%2C%20not%20published-eab308" alt="Claude skills guide approved, not published"></a>
+  <a href="https://github.com/cline/mcp-marketplace/issues/4792"><img src="https://img.shields.io/badge/Cline%20Marketplace-submitted-eab308" alt="Cline Marketplace submission pending"></a>
+</p>
+
+## Integrations & marketplaces
+
+**Choose your AI client.** Full MCP connections provide map inspection, brush/entity editing, route and clearance checks, content discovery, and compile diagnostics, with backups and approvals. The local plugin adds four guided workflows: full-app setup, mapping, read-only review and compile-log diagnosis.
+
+| Integration | Features | Setup & availability |
+| --- | --- | --- |
+| **Codex desktop / CLI** | Local MCP tools, four skills and verified silent full-app setup. | [Install the repository plugin](https://github.com/Contextary/Hammer-MCP-Plugins#install-with-codex). |
+| **ChatGPT local Work/Codex** | The same local plugin, skills and setup flow in supported Windows workspaces. | [Local workspace setup](https://github.com/Contextary/Hammer-MCP-Plugins#install-with-codex); client availability and workspace policy apply. |
+| **Claude Code** | Local MCP tools, setup skill, mapping reviews and compile guidance. | [Install the repository plugin](https://github.com/Contextary/Hammer-MCP-Plugins#install-with-claude-code). The full MCP plugin is not listed in Claude's curated directory. |
+| **Cline** | Native stdio connection to the full app; agent-guided setup and a real `account_status` call tested. | [Cline setup](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/llms-install.md#cline-specific-configuration) · [Marketplace submission #4792](https://github.com/cline/mcp-marketplace/issues/4792), awaiting maintainers. |
+| **Claude Desktop / compatible MCPB hosts** | Packaged Node stdio bridge and setup helpers; connects to the already-installed full Windows app. | [Windows MCPB instructions](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md) · [Download v0.3.0](https://github.com/Contextary/Hammer-MCP-Plugins/releases/tag/v0.3.0). |
+| **Hammer Mapping Guide by Contextary** | Two instruction-only skills: review supplied mapping material and explain supplied compile logs. No live editor access. | [Use the guide from the repository marketplace](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/plugins/hammer-mapping-guide/README.md). Claude directory **v0.1.4 approved; publication pending**. |
+| **Cursor · VS Code / Copilot · Windsurf · OpenCode** | Direct MCP tool access through app-generated local HTTP configuration. Plugin skills are a separate package. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
+| **Gemini CLI · Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
+| **Other local MCP clients** | Standard stdio or authenticated Streamable HTTP; use the installed server and app-generated settings. | [Connection guide](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/INSTALL.md). |
+
+**Find the packages:** [Plugin marketplace & source](https://github.com/Contextary/Hammer-MCP-Plugins) · [Plugin downloads](https://github.com/Contextary/Hammer-MCP-Plugins/releases) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate) · [Windows application](https://github.com/Contextary/Hammer-MCP-Ultimate-Download/releases/latest) · [Tool catalog](https://contextary.dev/?view=tools).
+
+Full editor connections run locally on the editor's Windows PC and require the complete application, user sign-in and an active trial/license for mapping tools. Web/mobile/cloud chats cannot reach the local editor through these packages. The instruction-only guide works with material supplied in chat. Built-in client configuration, tested setup and curated-directory approval are separate statuses; see the [acceptance report](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/acceptance.md) and [publication status](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/directory-listing.md).
+
 ![Hammer MCP Ultimate dashboard showing the editor connection, MCP server and map controls](assets/dashboard.png)
 
 ## AI-assisted Garry's Mod mapping
