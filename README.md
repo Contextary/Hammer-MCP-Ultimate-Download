@@ -33,6 +33,8 @@
   <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md"><img src="https://img.shields.io/badge/MCPB-Windows%20bundle-0078d6" alt="Windows MCPB desktop bundle"></a>
   <a href="https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory"><img src="https://img.shields.io/badge/Claude%20skills-published-22c55e" alt="Claude skills guide published"></a>
   <a href="https://github.com/cline/mcp-marketplace/issues/4792"><img src="https://img.shields.io/badge/Cline%20Marketplace-submitted-eab308" alt="Cline Marketplace submission pending"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Gemini"><img src="https://img.shields.io/badge/Gemini%20CLI-extension%20available-4285f4" alt="Gemini CLI extension available"></a>
+  <a href="https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/openai-guide.md"><img src="https://img.shields.io/badge/OpenAI%20guide-package%20ready-eab308" alt="OpenAI skills guide package ready, not directory approved"></a>
 </p>
 
 ## Integrations & marketplaces
@@ -48,7 +50,8 @@
 | **Claude Desktop / compatible MCPB hosts** | Packaged Node stdio bridge and setup helpers; connects to the already-installed full Windows app. | [Windows MCPB instructions](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/docs/mcpb.md) · [Download v0.3.0](https://github.com/Contextary/Hammer-MCP-Plugins/releases/tag/v0.3.0). |
 | **Hammer Mapping Guide by Contextary** | Two instruction-only skills: review supplied mapping material and explain supplied compile logs. No live editor access. | [Install from the Claude Directory](https://claude.ai/plugins/id/c7ca1de1-552d-4e5e-b02f-18d6126be870%40anthropic-plugin-directory) · [Repository marketplace](https://github.com/Contextary/Hammer-MCP-Plugins#instruction-only-mapping-companion). **v0.1.4 live**. |
 | **Cursor · VS Code / Copilot · Windsurf · OpenCode** | Direct MCP tool access through app-generated local HTTP configuration. Plugin skills are a separate package. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
-| **Gemini CLI · Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
+| **Gemini CLI extension** | Native local stdio bridge, four skills and verified full-app setup. | [Install the Contextary extension](https://github.com/Contextary/Hammer-MCP-Gemini) · [Windows release](https://github.com/Contextary/Hammer-MCP-Gemini/releases/tag/v0.1.0). Gallery discovery requested; listing not yet confirmed. |
+| **Antigravity** | App-provided local HTTP configuration for direct MCP tools. | In the full app, open **Clients** and copy the matching configuration. [Setup documentation](https://contextary.dev/?view=docs). |
 | **Other local MCP clients** | Standard stdio or authenticated Streamable HTTP; use the installed server and app-generated settings. | [Connection guide](https://github.com/Contextary/Hammer-MCP-Plugins/blob/main/INSTALL.md). |
 
 **Find the packages:** [Plugin marketplace & source](https://github.com/Contextary/Hammer-MCP-Plugins) · [Plugin downloads](https://github.com/Contextary/Hammer-MCP-Plugins/releases) · [Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Contextary%2Fhammer-mcp-ultimate) · [Windows application](https://github.com/Contextary/Hammer-MCP-Ultimate-Download/releases/latest) · [Tool catalog](https://contextary.dev/?view=tools).
